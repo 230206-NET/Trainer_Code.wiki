@@ -1,4 +1,4 @@
-## Overview
+## Overview - Presentation on 3/23
 For the technology project, you'll create a full stack web application utilizing the technologies we've learned so far.
 You'll pick from the following 4 themes for MVP features
 - [Trello Workplace Invite](https://trello.com/invite/230206net/ATTI8f250733ac1dd24ebe04a3de7c75875d53D8521C)
